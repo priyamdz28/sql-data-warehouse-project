@@ -38,3 +38,15 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ## 🛡️ License
 
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## 👋 Hi, I'm Priyam Dutta!
+
+I'm an aspiring **Data Analyst** with a background in International Business and experience in Retail Operations.
+
+Currently learning and working with **SQL, Excel, Power BI, and Python** to develop my data analytics skills.
+
+I'm passionate about turning raw data into meaningful insights and solving real-world business problems through data.
+
+🚀 Always learning, exploring, and building new projects!
