@@ -1,0 +1,14 @@
+-- Checking All objects in the Database
+
+SELECT * FROM INFORMATION_SCHEMA.TABLES
+
+-- Checking All Columns in the Database
+
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'dim_customer'
+
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'dim_products'
+
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'fact_sales'
